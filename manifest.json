@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Authenticity Check for X",
+  "version": "1.0",
+  "description": "Provides real-time authenticity warnings for content on X (Twitter) using the Smart Authenticity Ecosystem.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://twitter.com/*", "https://x.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "host_permissions": [
+    "https://twitter.com/*",
+    "https://x.com/*",
+    "https://generativelanguage.googleapis.com/*" 
+  ]
+}
