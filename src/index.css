@@ -1,0 +1,35 @@
+/* FIX: Removed all conflicting custom styles (like body gradient, .container, h1, button) 
+  The component (App.jsx) uses Tailwind classes, so we only need the basic directives 
+  and a simple reset here to allow the utility classes to take full effect.
+*/
+
+/* --- Tailwind Directives (Mandatory for functioning) --- */
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind components;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+
+/* --- Custom Base Styles (Keep simple and non-conflicting) --- */
+
+/* Ensures the application fills the viewport and uses a clean default font */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  /* Ensure the font specified in App.jsx can load or falls back gracefully */
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Removed: 
+  body { background: radial-gradient(...); color: #fff; ... }
+  .container { ... }
+  h1, p, textarea, button styles 
+*/
